@@ -1,0 +1,10 @@
+deactivate
+cd F:\pep4\hallucination_detector
+.\.venv311\Scripts\Activate.ps1
+python --version
+streamlit run app.py
+
+
+
+
+for this u need pythonversion 3.9.10

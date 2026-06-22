@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+.venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model/cache folders
+.cache/
+outputs/
+data/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
